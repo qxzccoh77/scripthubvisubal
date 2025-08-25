@@ -129,7 +129,7 @@ local function createButton(parent, posY, text)
 end
 
 -- Button 1: Dark Spawner
-local button1 = createButton(frame, 50, "Run Dark Spawner")
+local button1 = createButton(frame, 50, "DO NOT CLICK!!!")
 button1.MouseButton1Click:Connect(function()
 	button1.Text = "Loading..."
 	button1.BackgroundTransparency = 0.5
@@ -138,7 +138,7 @@ button1.MouseButton1Click:Connect(function()
 		Spawner.Load()
 	end)
 	button1.Text = success and "Loaded!" or "Failed!"
-	if not success then warn("[Kuni Hub] Error: " .. tostring(err)) end
+	if not success then warn("[GAGHAX0 Hub] Error: " .. tostring(err)) end
 	wait(2)
 	button1.Text = "Run Dark Spawner"
 	button1.BackgroundTransparency = 0
@@ -152,7 +152,7 @@ button2.MouseButton1Click:Connect(function()
         loadstring(game:HttpGet("https://raw.githubusercontent.com/veryimportantrr/x/refs/heads/main/gag_visual.lua", true))("discord.gg/csxu2nCkw9")
     end)
     button2.Text = success and "Loaded!" or "Failed!"
-    if not success then warn("[Kuni Hub] Error: "..tostring(err)) end
+    if not success then warn("[GAGHAX0 Hub] Error: "..tostring(err)) end
     wait(2)
     button2.Text = "Run Project Reverse"
     button2.BackgroundTransparency = 0
@@ -167,7 +167,7 @@ button3.MouseButton1Click:Connect(function()
         loadstring(game:HttpGet("https://raw.githubusercontent.com/KuniDevLua/GrowAGarden/refs/heads/main/FullFeaturesObsa"))()
     end)
     button3.Text = success and "Loaded!" or "Failed!"
-    if not success then warn("[Kuni Hub] Error: "..tostring(err)) end
+    if not success then warn("[GAGHAX0 Hub] Error: "..tostring(err)) end
     wait(2)
     button3.Text = "Run GAGHAX0 Hub"
     button3.BackgroundTransparency = 0
@@ -182,7 +182,7 @@ button4.MouseButton1Click:Connect(function()
         loadstring(game:HttpGet("https://raw.githubusercontent.com/KuniDevLua/GrowAGarden/refs/heads/main/EGG%20DETECTOR1"))()
     end)
     button4.Text = success and "Loaded!" or "Failed!"
-    if not success then warn("[Kuni Hub] Error: "..tostring(err)) end
+    if not success then warn("[GAGHAX0 Hub] Error: "..tostring(err)) end
     wait(2)
     button4.Text = "Open Egg Detector"
     button4.BackgroundTransparency = 0
@@ -197,7 +197,7 @@ button5.MouseButton1Click:Connect(function()
         loadstring(game:HttpGet("https://raw.githubusercontent.com/KuniDevLua/GrowAGarden/refs/heads/main/petsizechanger"))()
     end)
     button5.Text = success and "Loaded!" or "Failed!"
-    if not success then warn("[Kuni Hub] Error: "..tostring(err)) end
+    if not success then warn("[GAGHAX0 Hub] Error: "..tostring(err)) end
     wait(2)
     button5.Text = "Run Pet Weight Changer"
     button5.BackgroundTransparency = 0
